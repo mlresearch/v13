@@ -26,6 +26,7 @@ lastpage: 346
 page: 331-346
 order: 331
 cycles: false
+bibtex_author: Hajimirsadeghi, Hossein and Ahmadabadi, Majid Nili and Ajallooeian, Mostafa and Araabi, Babak and Moradi, Hadi
 author:
 - given: Hossein
   family: Hajimirsadeghi
