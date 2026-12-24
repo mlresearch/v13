@@ -15,6 +15,7 @@ abstract: In general, imitation is imprecisely used to address different levels 
   of our model for concept extraction, symbol emergence, motion pattern recognition,
   and regeneration.
 pdf: http://proceedings.mlr.press/v13/hajimirsadeghi10a/hajimirsadeghi10a.pdf
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: hajimirsadeghi10a
